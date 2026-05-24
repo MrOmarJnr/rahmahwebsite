@@ -1,0 +1,848 @@
+<!-- ====================================== -->
+<!-- GALLERY PAGE - gallery.html -->
+<!-- ====================================== -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gallery - AR-RAHMAH Trust Foundation</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style_gallery.css" />
+   
+  </head>
+
+  <body>
+    <!-- TOPBAR -->
+   <div class="topbar">
+      <div class="container">
+        <div class="topbar-left">
+          <span>☎ +233 277 788 286</span>
+          <span>☎ +233 241 347 647</span>
+          <span>✉ arrahmahtrustfoundation.gh@yahoo.com</span>
+        </div>
+        <div class="topbar-right">
+          <span>
+            <a href="#"><i class="fab fa-facebook-f"></i></a
+          ></span>
+          <span>
+            <a href="#"><i class="fab fa-whatsapp"></i></a
+          ></span>
+          <span>
+            <a href="#"><i class="fab fa-instagram"></i></a
+          ></span>
+        </div>
+      </div>
+    </div>
+
+  <nav>
+
+  <div class="nav-inner">
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+      <div class="logo-circle">
+        <img
+          src="./assets/images/rahmahlogoremovebg.png"
+          alt="AR-RAHMAH Logo"
+        />
+      </div>
+
+      <div class="logo-text">
+        <div class="brand">AR-RAHMAH</div>
+        <div class="sub">Trust Foundation-Ghana (ARTF-GH)</div>
+      </div>
+
+    </div>
+
+
+
+    <!-- MOBILE TOGGLE -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+      <i class="fas fa-bars"></i>
+
+    </div>
+
+
+
+    <!-- NAV LINKS -->
+
+    <div class="nav-links" id="navLinks">
+
+      <a href="index.html" class="active">Home</a>
+
+      <a href="aboutus.html">About Us</a>
+
+
+
+      <!-- DROPDOWN -->
+
+      <div class="dropdown">
+
+        <div class="dropdown-btn">
+
+          Programs
+
+          <i class="fas fa-chevron-down"></i>
+
+        </div>
+
+        <div class="dropdown-menu">
+
+          <a href="programs.html#education">Education Programs</a>
+
+          <a href="programs.html#emergency">
+            Emergency Relief Programs
+          </a>
+
+          <a href="programs.html#health">Health Programs</a>
+
+          <a href="programs.html#livelihood">
+            Livelihood Programs
+          </a>
+
+          <a href="programs.html#seasonal">
+            Seasonal Religious Programs
+          </a>
+
+          <a href="programs.html#shelter">
+            Shelter Programs
+          </a>
+
+          <a href="programs.html#water">
+            Water & Sanitation Programs
+          </a>
+
+          <a href="programs.html#orphans">
+            Funding of Orphans
+          </a>
+
+          <a href="programs.html#quran">
+            Distributing Qur’an
+          </a>
+
+          <a href="programs.html#boreholes">
+            Digging Wells & Boreholes
+          </a>
+
+          <a href="programs.html#iftaar">
+            Ramadan IFTAAR Programs
+          </a>
+
+          <a href="programs.html#qurbani">
+            QURBANI Distribution
+          </a>
+
+        </div>
+
+      </div>
+
+
+
+      <a href="projects.html">Projects</a>
+
+      <a href="gallery.html">Gallery</a>
+
+      <a href="contact.html">Contact Us</a>
+
+      <a href="donate.html" class="btn-donate-nav">
+        DONATE NOW
+      </a>
+
+    </div>
+
+  </div>
+
+</nav>
+
+    <!-- HERO -->
+
+    <section class="hero-new">
+      <div class="container">
+        <h1>Our Gallery</h1>
+
+        <p>
+          Moments of impact, hope and transformation. Explore our gallery to see
+          how we are changing lives and building stronger communities.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTERS -->
+
+    <section class="filters">
+      <div class="container">
+        <div class="filter-buttons">
+          <button class="active">All Projects</button>
+
+          <button>Water & Sanitation</button>
+
+          <button>Education</button>
+
+          <button>Women Empowerment</button>
+
+          <button>Health</button>
+
+          <button>Community Support</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="gallery">
+      <div class="container">
+        <div class="gallery-grid">
+          <!-- CARD -->
+
+          <div class="gallery-card">
+            <img
+              src="./assets/images/borehole1.jpeg"
+            />
+
+            <div class="gallery-content">
+              <h3>Borehole & Water Projects</h3>
+
+           
+
+              <a onclick="openModal()">
+                View Gallery
+
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="gallery-card">
+            <img
+              src="./assets/images/building1.jpeg"
+            />
+
+            <div class="gallery-content">
+              <h3>School and Mosque Projects</h3>
+
+                   <a onclick="openModal('school')">
+
+      View Gallery
+
+      <i class="fas fa-arrow-right"></i>
+
+    </a>
+            </div>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="gallery-card">
+            <img
+              src="./assets/images/food1.jpeg"
+            />
+
+            <div class="gallery-content">
+              <h3>Food Distribution</h3>
+
+             
+
+              <a onclick="openModal('food')">
+                View Gallery
+
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- CARD -->
+
+          <div class="gallery-card">
+            <img
+              src="./assets/images/qurban1.jpeg"
+            />
+
+            <div class="gallery-content">
+              <h3>Qurban Distribution</h3>
+
+            
+
+               <a onclick="openModal('qurban')">
+
+      View Gallery
+
+      <i class="fas fa-arrow-right"></i>
+
+    </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+
+    <div class="modal" id="galleryModal">
+      <div class="modal-content">
+        <div class="close-modal" onclick="closeModal()">×</div>
+
+        <h2>Borehole & Water Projects</h2>
+
+        <p>Providing clean and safe drinking water to communities in need.</p>
+
+        <div class="carousel">
+          <div class="arrow left" onclick="prevSlide()">
+            <i class="fas fa-chevron-left"></i>
+          </div>
+
+          <img
+            id="mainImage"
+            src="./assets/images/borehole/borehole1.jpeg"
+          />
+
+          <div class="arrow right" onclick="nextSlide()">
+            <i class="fas fa-chevron-right"></i>
+          </div>
+        </div>
+
+        <div class="thumbnails">
+          <img
+            class="thumb active"
+            src="./assets/images/borehole/borehole1.jpeg"
+          />
+
+          <img
+            class="thumb"
+            src="./assets/images/borehole/borehole2.jpeg"
+          />
+
+          <img
+            class="thumb"
+            src="./assets/images/borehole/borehole3.jpeg"
+          />
+
+          <img
+            class="thumb"
+            src="./assets/images/borehole/borehole4.jpeg"
+          />
+
+          <img
+            class="thumb"
+            src="./assets/images/borehole/borehole5.jpeg"
+          />
+        
+        </div>
+
+        <div class="modal-footer">
+    
+
+          <a href="#" class="download-btn"> Download All Photos </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMPACT -->
+
+    <section class="impact">
+      <div class="container">
+        <div class="impact-grid">
+          <div class="impact-item">
+            <i class="fas fa-users"></i>
+            <h2>10+</h2>
+            <p>Years of Service</p>
+          </div>
+
+          <div class="impact-item">
+            <i class="fas fa-globe-africa"></i>
+            <h2>5</h2>
+            <p>Countries Reached</p>
+          </div>
+
+          <div class="impact-item">
+            <i class="fas fa-people-group"></i>
+            <h2>1000+</h2>
+            <p>Families Supported</p>
+          </div>
+
+          <div class="impact-item">
+            <i class="fas fa-droplet"></i>
+            <h2>150+</h2>
+            <p>Water Projects</p>
+          </div>
+
+          <div class="impact-item">
+            <i class="fas fa-book-open"></i>
+            <h2>200+</h2>
+            <p>Education Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+
+    <footer id="contact">
+      <div class="container footer-main">
+        <div class="footer-col">
+            <div class="logo-circle">
+            <i> <img src="./assets/images/rahmahlogoremovebg.png" alt="AR-RAHMAH Logo" style="width: 100%; height: 100%; object-fit: contain;" /> </i>
+          </div>
+          <p>
+            A Ghanaian based international relief, development and charity
+            organization committed to transforming lives and empowering
+            communities.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Programs</li>
+            <li>Projects</li>
+            <li>Gallery</li>
+            <li>Contact Us</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li>Education</li>
+            <li>Health</li>
+            <li>Water & Sanitation</li>
+            <li>Orphan Support</li>
+            <li>Livelihood</li>
+            <li>All Programs</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>☎ +233 277 788 286</p>
+          <p>☎ +233 241 347 647</p>
+          <p>☎ +233 243 471 603</p>
+          <p>☎ +233 302 520 374</p>
+          <p>✉ arrahmahtrustfoundation.gh@yahoo.com</p>
+          <p>📍 P. O. BOX MB 29, MINISTRIES-ACCRA</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <div class="socials">
+            <span>
+              <a href="#"><i class="fab fa-facebook-f"></i></a
+            ></span>
+            <span>
+              <a href="#"><i class="fab fa-instagram"></i></a
+            ></span>
+            <span>
+              <a href="#"><i class="fab fa-youtube"></i></a
+            ></span>
+            <span>
+              <a href="#"><i class="fab fa-whatsapp"></i></a
+            ></span>
+          </div>
+          <a class="whatsapp" href="#">Contact Us on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="container copyright">
+        <span
+          >© 2026 AR-RAHMAH TRUST FOUNDATION-GHANA (ARTF-GH). All Rights
+          Reserved.</span
+        >
+        <span>Designed by <strong>AllROund IT Solutions</strong></span>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+  <script>
+
+  /* ====================================== */
+  /* MODAL */
+  /* ====================================== */
+
+  const modal =
+    document.getElementById("galleryModal");
+
+  const mainImage =
+    document.getElementById("mainImage");
+
+  const thumbsContainer =
+    document.querySelector(".thumbnails");
+
+  const modalTitle =
+    document.querySelector(".modal-content h2");
+
+  const modalDescription =
+    document.querySelector(".modal-content p");
+
+
+
+  /* ====================================== */
+  /* GALLERY DATA */
+  /* ====================================== */
+
+  const galleries = {
+
+    borehole: {
+
+      title:
+      "Borehole & Water Projects",
+
+      description:
+      "Providing clean and safe drinking water to communities in need.",
+
+      images:[
+
+        "./assets/images/borehole/borehole1.jpeg",
+
+        "./assets/images/borehole/borehole2.jpeg",
+
+        "./assets/images/borehole/borehole3.jpeg",
+
+        "./assets/images/borehole/borehole4.jpeg",
+
+        "./assets/images/borehole/borehole5.jpeg"
+
+      ]
+
+    },
+
+
+
+    school: {
+
+      title:
+      "School and Mosque Projects",
+
+      description:
+      "Supporting communities through school and mosque construction projects.",
+
+      images:[
+
+        "./assets/images/school/building1.jpeg",
+
+        "./assets/images/school/school2.jpeg",
+
+        "./assets/images/school/school3.jpeg",
+
+        "./assets/images/school/school4.jpeg",
+         "./assets/images/school/school5.jpeg",
+          "./assets/images/school/school6.jpeg"
+
+      ]
+
+    },
+
+
+
+    food: {
+
+      title:
+      "Food Distribution",
+
+      description:
+      "Providing food support and humanitarian relief to vulnerable families.",
+
+      images:[
+
+        "./assets/images/foodsupply/food1.jpeg",
+
+        "./assets/images/foodsupply/food2.jpeg",
+
+        "./assets/images/foodsupply/food3.jpeg",
+
+        "./assets/images/foodsupply/food4.jpeg",
+         "./assets/images/foodsupply/food5.jpeg",
+          "./assets/images/foodsupply/food6.jpeg"
+          , "./assets/images/foodsupply/food6.jpeg"
+
+      ]
+
+    },
+
+
+
+    qurban: {
+
+      title:
+      "Qurban Distribution",
+
+      description:
+      "Distributing Qurban meat to needy families during Eid celebrations.",
+
+      images:[
+
+        "./assets/images/qurban/qurban1.jpeg",
+
+        "./assets/images/qurban/qurban2.jpeg",
+
+        "./assets/images/qurban/qurban3.jpeg",
+
+        "./assets/images/qurban/qurban4.jpeg",
+         "./assets/images/qurban/qurban5.jpeg",
+          "./assets/images/qurban/qurban6.jpeg",
+           "./assets/images/qurban/qurban7.jpeg",
+          
+
+      ]
+
+    }
+
+  };
+
+
+
+  /* ====================================== */
+  /* VARIABLES */
+  /* ====================================== */
+
+  let currentGallery = [];
+
+  let currentIndex = 0;
+
+
+
+  /* ====================================== */
+  /* OPEN MODAL */
+  /* ====================================== */
+
+  function openModal(galleryName = "borehole") {
+
+    const gallery =
+      galleries[galleryName];
+
+
+
+    currentGallery =
+      gallery.images;
+
+
+
+    currentIndex = 0;
+
+
+
+    modalTitle.innerText =
+      gallery.title;
+
+
+
+    modalDescription.innerText =
+      gallery.description;
+
+
+
+    modal.classList.add("active");
+
+
+
+    generateThumbnails();
+
+    updateImage();
+
+  }
+
+
+
+  /* ====================================== */
+  /* CLOSE MODAL */
+  /* ====================================== */
+
+  function closeModal() {
+
+    modal.classList.remove("active");
+
+  }
+
+
+
+  /* ====================================== */
+  /* UPDATE IMAGE */
+  /* ====================================== */
+
+  function updateImage() {
+
+    mainImage.src =
+      currentGallery[currentIndex];
+
+
+
+    const thumbs =
+      document.querySelectorAll(".thumb");
+
+
+
+    thumbs.forEach((thumb, index) => {
+
+      thumb.classList.remove("active");
+
+
+
+      if(index === currentIndex){
+
+        thumb.classList.add("active");
+
+      }
+
+    });
+
+  }
+
+
+
+  /* ====================================== */
+  /* NEXT SLIDE */
+  /* ====================================== */
+
+  function nextSlide() {
+
+    currentIndex++;
+
+
+
+    if(currentIndex >= currentGallery.length){
+
+      currentIndex = 0;
+
+    }
+
+
+
+    updateImage();
+
+  }
+
+
+
+  /* ====================================== */
+  /* PREVIOUS SLIDE */
+  /* ====================================== */
+
+  function prevSlide() {
+
+    currentIndex--;
+
+
+
+    if(currentIndex < 0){
+
+      currentIndex =
+        currentGallery.length - 1;
+
+    }
+
+
+
+    updateImage();
+
+  }
+
+
+
+  /* ====================================== */
+  /* GENERATE THUMBNAILS */
+  /* ====================================== */
+
+  function generateThumbnails() {
+
+    thumbsContainer.innerHTML = "";
+
+
+
+    currentGallery.forEach((image, index) => {
+
+      const thumb =
+        document.createElement("img");
+
+
+
+      thumb.src = image;
+
+      thumb.classList.add("thumb");
+
+
+
+      if(index === 0){
+
+        thumb.classList.add("active");
+
+      }
+
+
+
+      thumb.addEventListener("click", () => {
+
+        currentIndex = index;
+
+        updateImage();
+
+      });
+
+
+
+      thumbsContainer.appendChild(thumb);
+
+    });
+
+  }
+
+
+
+  /* ====================================== */
+  /* CLOSE WHEN CLICK OUTSIDE */
+  /* ====================================== */
+
+  window.addEventListener("click", (e) => {
+
+    if(e.target === modal){
+
+      closeModal();
+
+    }
+
+  });
+
+</script>
+
+    
+ <script>
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+
+
+const dropdownBtn = document.querySelector(".dropdown-btn");
+
+const dropdown = document.querySelector(".dropdown");
+
+dropdownBtn.addEventListener("click", () => {
+  dropdown.classList.toggle("active");
+});
+
+</script>
+  </body>
+</html>

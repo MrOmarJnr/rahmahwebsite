@@ -1,0 +1,15 @@
+# PHP backend
+*.php
+
+# env
+.env
+.env.local
+
+# logs
+*.log
+
+# node
+node_modules
+
+# vercel
+.vercel
