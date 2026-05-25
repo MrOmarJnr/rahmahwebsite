@@ -90,7 +90,7 @@ img {
 /* ======================================== */
 
 nav {
-  padding: 18px 0;
+  padding: 5px 0;
   background: #fff;
   box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
   position: sticky;
@@ -118,7 +118,6 @@ nav {
   width: 65px;
   height: 65px;
   border-radius: 50%;
-  border: 3px solid #0f9d58;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -139,7 +138,7 @@ nav {
 }
 
 .logo-text .sub {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   color: #444;
 }
@@ -825,6 +824,6 @@ footer {
   }
 
   .logo-text .sub {
-    font-size: 9px;
+    font-size: 11px;
   }
 }

@@ -116,7 +116,7 @@ nav {
   width: 65px;
   height: 65px;
   border-radius: 50%;
-  border: 3px solid #88cdb3;
+
   background: #f8fffb;
   display: flex;
   align-items: center;
@@ -139,7 +139,7 @@ nav {
 }
 
 .logo-text .sub {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--green-dark);
   font-weight: 700;
   letter-spacing: .2px;
@@ -787,7 +787,7 @@ footer {
   }
 
   .logo-text .sub {
-    font-size: 9px;
+    font-size: 11px;
   }
 
   .nav-inner {
